@@ -1,4 +1,6 @@
-# Lighthouse test – Transavia.com
+
+Transavia.com is de officiële website van Transavia, een Nederlandse luchtvaartmaatschappij. Op de site kun je vluchten zoeken, boeken en beheren.
+
 
 Voor dit onderzoek heb ik een Lighthouse test gedaan op [transavia.com](https://www.transavia.com), voor zowel mobiel als desktop. Hieronder de resultaten in tabelvorm.
 
