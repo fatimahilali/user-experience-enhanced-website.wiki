@@ -33,7 +33,10 @@ Voor dit onderzoek heb ik een Lighthouse test gedaan op [transavia.com](https://
 
 | Mobiele conclusie |
 |-------------------|
-| De site werkt oké op mobiel, maar is nog niet super snel. Vooral het opschonen van overbodige code en sneller tonen van grote elementen kan helpen. |
+| Mobiele site is oké, maar kan sneller met minder code en snellere elementen.|
+
+<img width="800" alt="Scherm­afbeelding 2025-04-15 om 15 49 25" src="https://github.com/user-attachments/assets/cedcdfc9-60ec-4f69-a8dd-d95eb537895a" />
+
 
 ---
 
@@ -66,4 +69,6 @@ Voor dit onderzoek heb ik een Lighthouse test gedaan op [transavia.com](https://
 
 | Desktop conclusie |
 |-------------------|
-| De desktopversie is super goed. Alleen nog kleine verbeteringen nodig zoals betere formaten en minder overbodige code. |
+| De desktopversie is super goed. Alleen nog wat kleine dingen verbeteren, zoals afbeeldingen en overbodige code. |
+
+<img width="800" alt="Scherm­afbeelding 2025-04-15 om 20 36 29" src="https://github.com/user-attachments/assets/97ac45b0-d16d-4f9f-9929-45954141483a" />
